@@ -1,0 +1,94 @@
+alert_on_block: false
+anonymization_enabled: true
+custom_patterns:
+- context:
+  - проект
+  - project
+  - PRJ
+  entity: INTERNAL_PROJECT_CODE
+  name: project_code
+  regex: '\bPRJ-\d{4,8}\b'
+  score: 0.85
+- context:
+  - key
+  - api
+  - token
+  entity: API_KEY
+  name: api_key_pattern
+  regex: '\b(?:API-KEY|api_key|apikey)[''"]?\s*[:=]\s*[''"][A-Za-z0-9]{32,}[''"]'
+  score: 0.9
+operators:
+  COMPANY_PROJECT_ID:
+    chars_to_mask: 8
+    from_end: false
+    masking_char: '#'
+    type: mask
+  CREDIT_CARD:
+    chars_to_mask: 12
+    from_end: true
+    masking_char: '*'
+    type: mask
+  DEFAULT:
+    new_value: <REDACTED>
+    type: replace
+  EMAIL_ADDRESS:
+    type: redact
+  PASSWORD:
+    type: replace
+    new_value: <PASSWORD>
+  PHONE_NUMBER:
+    chars_to_mask: 7
+    from_end: false
+    masking_char: '*'
+    type: mask
+  RU_PHONE_NUMBER:
+    chars_to_mask: 7
+    from_end: false
+    masking_char: '*'
+    type: mask
+  RU_PASSPORT:
+    chars_to_mask: 8
+    from_end: true
+    masking_char: '*'
+    type: mask
+  RU_SNILS:
+    chars_to_mask: 9
+    from_end: true
+    masking_char: '*'
+    type: mask
+  RU_INN:
+    chars_to_mask: 8
+    from_end: true
+    masking_char: '*'
+    type: mask
+  US_SSN:
+    chars_to_mask: 9
+    from_end: true
+    masking_char: '*'
+    type: mask
+performance:
+  max_file_size_mb: 100
+  timeout_seconds: 30
+policy_rules:
+  CREDIT_CARD: 0
+  EMAIL_ADDRESS: 0
+  PHONE_NUMBER: 0
+  RU_PHONE_NUMBER: 0
+  RU_PASSPORT: 0
+  RU_SNILS: 0
+  RU_INN: 0
+  PASSWORD: 0
+  US_SSN: 0
+policy_actions:
+  CREDIT_CARD: block
+  EMAIL_ADDRESS: block
+  PHONE_NUMBER: block
+  RU_PHONE_NUMBER: block
+  RU_PASSPORT: block
+  RU_SNILS: block
+  RU_INN: block
+  PASSWORD: block
+  US_SSN: block
+languages:
+- en
+- ru

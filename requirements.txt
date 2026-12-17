@@ -1,0 +1,13 @@
+click
+presidio-analyzer
+presidio-anonymizer
+python-docx
+pypdf
+PyYAML
+requests
+
+# OCR распознавание текста с изображений и сканов PDF
+Pillow
+pytesseract
+winsdk; sys_platform == "win32" and python_version < "3.12"
+pypdfium2

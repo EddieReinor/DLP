@@ -1,0 +1,297 @@
+operators:
+  DEFAULT:
+    type: replace
+    new_value: <REDACTED>
+  CREDIT_CARD:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 12
+    from_end: true
+  EMAIL_ADDRESS:
+    type: redact
+  PASSWORD:
+    type: replace
+    new_value: <PASSWORD>
+  PHONE_NUMBER:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 7
+    from_end: false
+  RU_PHONE_NUMBER:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 7
+    from_end: false
+  US_SSN:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  RU_PASSPORT:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 8
+    from_end: true
+  RU_SNILS:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 9
+    from_end: true
+  RU_INN:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 8
+    from_end: true
+  RU_OGRN:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 9
+    from_end: true
+  RU_OGRNIP:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 11
+    from_end: true
+  RU_KPP:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  RU_BIK:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  RU_ACCOUNT:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 16
+    from_end: true
+  RU_FIO:
+    type: replace
+    new_value: <ФИО>
+  API_KEY:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 8
+    from_end: true
+  PRIVATE_KEY:
+    type: replace
+    new_value: <PRIVATE_KEY>
+  IBAN_CODE:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 12
+    from_end: true
+  COMPANY_PROJECT_ID:
+    type: mask
+    masking_char: '#'
+    chars_to_mask: 8
+    from_end: false
+  US_ITIN:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  US_EIN:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 6
+    from_end: true
+  US_BANK_ROUTING:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  US_DRIVER_LICENSE:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  FOREIGN_PASSPORT:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 6
+    from_end: true
+  PASSPORT_MRZ:
+    type: replace
+    new_value: <MRZ>
+  FOREIGN_NAME:
+    type: replace
+    new_value: <NAME>
+  UK_NHS:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 6
+    from_end: true
+  UK_NINO:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  SWIFT_BIC:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  DE_TAX_ID:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 7
+    from_end: true
+  FR_INSEE:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 8
+    from_end: true
+  ES_DNI:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  ES_NIE:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  IT_CODICE_FISCALE:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 8
+    from_end: true
+  PL_PESEL:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 7
+    from_end: true
+  NL_BSN:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  SE_PERSONNUMMER:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 6
+    from_end: true
+  CA_SIN:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+  AU_TFN:
+    type: mask
+    masking_char: '*'
+    chars_to_mask: 5
+    from_end: true
+policy_rules:
+  CREDIT_CARD: 0
+  US_SSN: 0
+  EMAIL_ADDRESS: 0
+  PHONE_NUMBER: 0
+  RU_PHONE_NUMBER: 0
+  RU_PASSPORT: 0
+  RU_SNILS: 0
+  RU_INN: 0
+  RU_OGRN: 0
+  RU_OGRNIP: 0
+  RU_KPP: 0
+  RU_BIK: 0
+  RU_ACCOUNT: 0
+  RU_FIO: 0
+  PASSWORD: 0
+  API_KEY: 0
+  PRIVATE_KEY: 0
+  IBAN_CODE: 0
+  US_ITIN: 0
+  US_EIN: 0
+  US_BANK_ROUTING: 0
+  US_DRIVER_LICENSE: 0
+  FOREIGN_PASSPORT: 0
+  PASSPORT_MRZ: 0
+  FOREIGN_NAME: 0
+  UK_NHS: 0
+  UK_NINO: 0
+  SWIFT_BIC: 0
+policy_actions:
+  CREDIT_CARD: block
+  US_SSN: block
+  EMAIL_ADDRESS: block
+  PHONE_NUMBER: block
+  RU_PHONE_NUMBER: block
+  RU_PASSPORT: block
+  RU_SNILS: block
+  RU_INN: mask
+  RU_OGRN: block
+  RU_OGRNIP: block
+  RU_KPP: mask
+  RU_BIK: mask
+  RU_ACCOUNT: block
+  RU_FIO: mask
+  PASSWORD: block
+  API_KEY: mask
+  PRIVATE_KEY: block
+  IBAN_CODE: block
+  US_ITIN: block
+  US_EIN: block
+  US_BANK_ROUTING: block
+  US_DRIVER_LICENSE: block
+  FOREIGN_PASSPORT: block
+  PASSPORT_MRZ: block
+  FOREIGN_NAME: mask
+  UK_NHS: block
+  UK_NINO: block
+  SWIFT_BIC: mask
+custom_patterns:
+- entity: INTERNAL_PROJECT_CODE
+  name: project_code
+  regex: \bPRJ-\d{4,8}\b
+  score: 0.85
+  context:
+  - проект
+  - project
+  - PRJ
+languages:
+- en
+- ru
+anonymization_enabled: true
+alert_on_block: true
+detection:
+  min_score: 0.3
+  disabled_recognizers:
+  - UrlRecognizer
+  - UsBankRecognizer
+  - UsLicenseRecognizer
+  - UsItinRecognizer
+  - UsPassportRecognizer
+  - NhsRecognizer
+  - MedicalLicenseRecognizer
+  - DateRecognizer
+  - SpacyRecognizer
+  - IpRecognizer
+  - MacAddressRecognizer
+  - UuidRecognizer
+  - PhoneRecognizer
+  - EmailRecognizer
+  - UsSsnRecognizer
+ocr:
+  enabled: true
+  engine: auto
+  languages:
+  - ru
+  - en
+  tesseract_cmd: null
+  preprocess: true
+  max_image_side: 4200
+  upscale_below: 1200
+  pdf_ocr: true
+  pdf_max_pages: 30
+  multi_pass: true
+  max_variants: 3
+  upscale_target: 2200
+  language_retry: true
+  save_steps: true
+  steps_dir: ocr_preprocess
+performance:
+  max_file_size_mb: 100
+  timeout_seconds: 30

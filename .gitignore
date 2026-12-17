@@ -1,0 +1,55 @@
+# Виртуальные окружения
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Локальные настройки
+.env
+!.env.example
+
+# Состояние и данные приложения
+.dlp_usb_state.json
+.dlp_block_state.json
+.gui_state.json
+*.log
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Результаты работы программы
+DLP_VS/bin/
+DLP_VS/sanitized/
+sanitized/
+DLP_VS/ocr_preprocess/
+ocr_preprocess/
+scan_test/
+*.csv
+*.docx
+*.pdf
+
+# Тестовые данные и изображения с персональными данными
+данные для тестирования/
+
+# Редакторы и файлы ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Локальные текстовые файлы
+*.txt
+!requirements.txt
